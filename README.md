@@ -41,6 +41,9 @@ How it works, with the CLAUDE.md rules I use for unattended runs:
 
 ## More
 
+Generate a matching `CLAUDE.md` for your project with the free [CLAUDE.md Builder](https://devpodo.github.io/claude-md-builder/).
+
+
 This hook is part of a larger kit with five skills (verify-ui, de-slop, unattended-run, ship-check, sharpen-prompt), two CLAUDE.md templates and a phone notification hook: [Claude Code Ship Kit on Ko-fi](https://ko-fi.com/s/ec132522d2) ($7). The hook here is free and complete on its own.
 
 ## License
